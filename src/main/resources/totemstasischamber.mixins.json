@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.example.totemstasischamber.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BarrelBlockEntityMixin",
+    "PlayerEntityMixin",
+    "TotemItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
