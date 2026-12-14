@@ -21,8 +21,8 @@
     "totemstasischamber.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.17.2",
-    "minecraft": "~26.4",
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1",
     "java": ">=21",
     "fabric-api": "*"
   },
