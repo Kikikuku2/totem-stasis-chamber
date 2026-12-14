@@ -16,8 +16,8 @@ dependencies {
     minecraft "com.mojang:minecraft:26.1.2"
     mappings "net.fabricmc:intermediary"
     modImplementation "net.fabricmc:fabric-loader:0.18.4"
-    modApi "net.fabricmc:fabric-api:0.95.0+26.1"
-    include "net.fabricmc:fabric-api:0.95.0+26.1"
+    modApi "net.fabricmc:fabric-api:0.155.2+26.1.2"
+    include "net.fabricmc:fabric-api:0.155.2+26.1.2"
 }
 
 java {
