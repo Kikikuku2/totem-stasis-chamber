@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "totemstasischamber",
-  "version": "26.1.2",
+  "version": "26.4.0",
   "name": "Totem Stasis Chamber",
   "description": "Allows storing totems in barrels with comparators to create linked copies. When the copy pops, the stored totem vanishes.",
   "authors": ["N0va"],
@@ -21,8 +21,8 @@
     "totemstasischamber.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.16.14",
-    "minecraft": "~1.21.4",
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~26.4",
     "java": ">=21",
     "fabric-api": "*"
   },
